@@ -44,3 +44,11 @@ Explore the interactive Tableau dashboard:
 ## 🎯 Objective
 
 To transform global coffee market data into meaningful visual insights and understand the relationships between production, consumption, trade, and pricing.
+
+## 👩‍💻 Author
+
+**Dejaswini G**
+
+Computer Science & Engineering Graduate | AI & Data Analytics Enthusiast
+
+**Project developed independently by Dejaswini G.**
